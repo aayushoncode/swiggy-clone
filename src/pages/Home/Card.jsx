@@ -5,7 +5,7 @@ const Card = () => {
   return (
     <div className=" flex flex-col items-center w-full">
       <h1 className="pt-30 pr-120 pb-5 font-bold text-2xl">
-        Discover best restaurants on Dineout
+        Discover best restaurants on Dineout6
       </h1>
       <div
         className="card-parent  flex h-fit w-[70vw]  pb-4 gap-x-4 overflow-auto no-scrollbar
@@ -66,7 +66,7 @@ const Card = () => {
                       Up to 10% off with bank offers
                     </button>
 
-                    <a href="#" className="text-blue-800 pl-1">
+                    <a href="/" className="text-blue-800 pl-1">
                       {discount}
                     </a>
                   </div>
